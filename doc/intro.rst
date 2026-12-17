@@ -149,7 +149,7 @@ example) the current collection will be overwritten.
 
 With this introduction you're now ready to get started using Pypeline!  If you
 have further questions, be sure to check the :doc:`API` docs or open an issue on the
-project `Github <https://github.com/kcorbitt/pypeline>`_.
+project `Github <https://github.com/corbt/pypeline>`_.
 
 Importing into Pandas
 =====================

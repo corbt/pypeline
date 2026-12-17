@@ -24,7 +24,7 @@ setup(
     description = "A database for processing and storing datasets based on LevelDB",
     license = "MIT",
     keywords = "levelDB big data data science",
-    url = "https://github.com/kcorbitt/pypeline",
+    url = "https://github.com/corbt/pypeline",
     packages=['pypeline'],
     long_description=long_description,
     classifiers=[

@@ -21,5 +21,5 @@ Links
 -----
 * [Docs](http://pypeline.readthedocs.org/en/latest/)
 * [PyPi Package](https://pypi.python.org/pypi/pypeline-db/)
-* [Source](https://github.com/kcorbitt/pypeline)
+* [Source](https://github.com/corbt/pypeline)
 * [Blog Post](http://corbt.com/blog/introducing-pypeline-db.html)
